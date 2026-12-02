@@ -35,7 +35,7 @@ import { PARTNERS } from '../../partners';
                 <p class="pcard__summary">{p.summary}</p>
                 <ul class="pcard__facts">
                   {p.overview
-                    .filter((o) => ['건설업 등록', '시공능력평가액', '시공능력 순위'].includes(o.label))
+                    .filter((o) => ['건설업 등록', '설립', '시공능력 순위'].includes(o.label))
                     .map((o) => (
                       <li><b>{o.label}</b>{o.value}</li>
                     ))}
